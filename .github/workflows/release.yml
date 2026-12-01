@@ -1,0 +1,17 @@
+name: Module release rehearsal
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  issues: read
+jobs:
+  release:
+    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/module-release.yml@0b5f0c30f6b09bb52c3bb7646b3d55e09d67b182
+    with:
+      mode: rehearse
+      gradle_version: '9.2.1'
+      mod_id: tyr_template
+      ci_pin: a7d47e9fabad6511c7e1958d24a6c1c1f7a18d22
