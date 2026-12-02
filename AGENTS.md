@@ -1,9 +1,9 @@
 # Tyr-Mod-Template — agent bootstrap
 Shared repository: heatwaveqc/Tyr-Development-Standards
-Revision: e776207ce705528eb90748a66b09ab4b4d22adba
+Governance ref: main (resolve full SHA at session startup)
 Profile: Minecraft
 
-Before mutations retrieve shared AGENTS.md and applicable routes at the exact pin. Stop affected mutations if unavailable; upgrade only through reviewed PR.
+Resolve current [shared main](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/AGENTS.md) SHA at startup; retrieve shared core, applicable routes and Minecraft profile at that exact SHA. Recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. If unavailable stop affected mutations. Follow [adoption and downstream review](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/workflows/adoption.md) and [integration-manager role](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/roles/integration-manager.md). Before build selection/dispatch, flag open standards-review issues, applicable tooling upgrades, compatibility gaps, owner and next action. Executable CI/build tooling and software artifact pins remain immutable; preserve stricter local authority and QA gates.
 
 ## Local contract
 - Purpose: reusable first-party NeoForge starter, no product gameplay. Keep reusable CI/release/dispatch policy in Development Standards. Product identity and ownership must be explicitly initialized in each derivative.
