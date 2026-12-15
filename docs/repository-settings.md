@@ -2,6 +2,8 @@
 
 This mirror records the verified selected Actions policy for the personal neutral template from the [administrator's batch-1 readback](https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7717958635). GitHub remains authoritative. The exact transition-host CI allowance was appended; other protections, permissions and workflow states were unchanged. No product activation or release authorization follows. Only settings explicitly reported in the receipt are recorded here.
 
+Batch 2 [verified readback](https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718763258) adds the exact release-rehearsal allowance only; other settings unchanged. No publication authority.
+
 <!-- tyr-settings:begin -->
 ```json
 {
@@ -45,13 +47,13 @@ This mirror records the verified selected Actions policy for the personal neutra
       "workstream": "Standards #135 administrative batch 1"
     },
     "actions.setting.patterns_allowed_count": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7717958635",
-      "evidence": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7717958635",
+      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718365206",
+      "evidence": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718763258",
       "kind": "nonsecret",
-      "value": 2,
-      "verified_at": "2026-12-14T23:52:00Z",
+      "verified_at": "2026-12-15T00:30:16Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Standards #135 administrative batch 1"
+      "workstream": "Standards #135 administrative batch 2 (receipt timestamp)",
+      "value": 3
     },
     "actions.setting.patterns_allowed_1": {
       "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7717958635",
@@ -70,6 +72,15 @@ This mirror records the verified selected Actions policy for the personal neutra
       "verified_at": "2026-12-14T23:52:00Z",
       "verified_by": "heatwaveqc",
       "workstream": "Standards #135 administrative batch 1"
+    },
+    "actions.setting.patterns_allowed_3": {
+      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718365206",
+      "evidence": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718763258",
+      "kind": "nonsecret",
+      "verified_at": "2026-12-15T00:30:16Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Standards #135 administrative batch 2 (receipt timestamp)",
+      "value": "Tyr-Development/Tyr-Standards-Transition/.github/workflows/module-release.yml@940d8ecdd9efd7a48ee88ddf6d01b607e74f9246"
     }
   }
 }
