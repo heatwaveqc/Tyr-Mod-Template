@@ -47,13 +47,13 @@ Batch 2 [verified readback](https://github.com/heatwaveqc/Tyr-Development-Standa
       "workstream": "Standards #135 administrative batch 1"
     },
     "actions.setting.patterns_allowed_count": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718365206",
-      "evidence": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7718763258",
       "kind": "nonsecret",
-      "verified_at": "2026-12-15T00:30:16Z",
+      "verified_at": "2026-12-15T23:23:56Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Standards #135 administrative batch 2 (receipt timestamp)",
-      "value": 3
+      "workstream": "Standards #135 final transfer",
+      "authorization": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7751013312",
+      "evidence": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7753236357",
+      "value": 5
     },
     "actions.setting.patterns_allowed_1": {
       "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/51#issuecomment-7717958635",
@@ -81,6 +81,24 @@ Batch 2 [verified readback](https://github.com/heatwaveqc/Tyr-Development-Standa
       "verified_by": "heatwaveqc",
       "workstream": "Standards #135 administrative batch 2 (receipt timestamp)",
       "value": "Tyr-Development/Tyr-Standards-Transition/.github/workflows/module-release.yml@940d8ecdd9efd7a48ee88ddf6d01b607e74f9246"
+    },
+    "actions.setting.patterns_allowed_4": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-15T23:23:56Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Standards #135 final transfer",
+      "authorization": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7751013312",
+      "evidence": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7753236357",
+      "value": "Tyr-Development/Tyr-Development-Standards/.github/workflows/standalone-module-ci.yml@d2c0c3bf339dc53b7a30ef6e0a99a45ca74f795c"
+    },
+    "actions.setting.patterns_allowed_5": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-15T23:23:56Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Standards #135 final transfer",
+      "authorization": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7751013312",
+      "evidence": "https://github.com/Tyr-Development/Tyr-Development-Standards/issues/51#issuecomment-7753236357",
+      "value": "Tyr-Development/Tyr-Development-Standards/.github/workflows/module-release.yml@2ce66915368eacdab8ebecce854a71e1188350fd"
     }
   }
 }
