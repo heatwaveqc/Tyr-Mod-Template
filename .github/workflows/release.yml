@@ -15,7 +15,7 @@ jobs:
       contents: write
       actions: read
       issues: read
-    uses: heatwaveqc/Tyr-Development-Standards/.github/workflows/module-release.yml@0b5f0c30f6b09bb52c3bb7646b3d55e09d67b182
+    uses: Tyr-Development/Tyr-Standards-Transition/.github/workflows/module-release.yml@940d8ecdd9efd7a48ee88ddf6d01b607e74f9246
     with:
       mode: rehearse
       gradle_version: '9.2.1'
